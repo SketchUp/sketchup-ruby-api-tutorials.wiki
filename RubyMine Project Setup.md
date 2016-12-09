@@ -1,12 +1,10 @@
-# RubyMine Project Setup
-
 <!--
     Table of Content auto-generated with "Markdown Toc" extension for
     Visual Studio Code.
 
     https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
 -->
-<!-- TOC depthFrom:2 -->
+<!-- TOC depthFrom:1 -->
 
 - [Creating the Project](#creating-the-project)
 - [Making the IDE SketchUp API aware](#making-the-ide-sketchup-api-aware)
@@ -17,7 +15,7 @@
 
 <!-- /TOC -->
 
-## Creating the Project
+# Creating the Project
 
 Lets start with creating a [RubyMine](https://www.jetbrains.com/ruby/) project for [TestUp](https://github.com/SketchUp/testup-2).
 
@@ -31,7 +29,7 @@ A fresh project looks quite minimal. You can find the project files under the Pr
 
   ![](images/RubyMine/RubyMine3.png)
 
-## Making the IDE SketchUp API aware
+# Making the IDE SketchUp API aware
 
 **Note:** *This step is just for convenience. If you don't care about the warnings you can skip to the next section.*
 
@@ -47,7 +45,7 @@ Clone a copy somewhere on your computer.
 
   ![](images/RubyMine/RubyMine5.png)
 
-### Adding Content Roots
+## Adding Content Roots
 
 Now we need to add the stubs to the project. Go to `File > Settings > Project Structure`
 
@@ -67,7 +65,7 @@ But still we are getting some warnings for methods that comes from `sketchup.rb`
 
 Now RubyMine is aware of everything related to the SketchUp Ruby API.
 
-### Exclusions
+## Exclusions
 
 Some last things we should do is mark the appropriate folders so that RubyMine knows about the SketchUp load path which is different from a standard Ruby installation. We also want to prevent RubyMine from parsing folders it doesn't need to parse.
 
@@ -81,13 +79,13 @@ We want to exclude `Tools/RubyStdLib` because it will confuse RubyMine. RubyMine
 
 Also exclude the `testup-2/ruby-c-extension folder` - no need to parse that.
 
-## Test Units
+# Test Units
 
 Next we mark the folders in TestUp that include the test units. This is also for convenience such that RubyMine knows what to include in auto-complete and other analysis.
 
   ![](images/RubyMine/RubyMine11.png)
 
-## Load Paths
+# Load Paths
 
 Finally we want to set the load paths;
 

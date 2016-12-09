@@ -1,12 +1,10 @@
-# RubyMine Extension Debugging
-
 <!--
     Table of Content auto-generated with "Markdown Toc" extension for
     Visual Studio Code.
 
     https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
 -->
-<!-- TOC depthFrom:2 -->
+<!-- TOC depthFrom:1 -->
 
 - [Setting Up the Debugger](#setting-up-the-debugger)
   - [Preparing SketchUp](#preparing-sketchup)
@@ -18,9 +16,11 @@
 
 <!-- /TOC -->
 
-## Setting Up the Debugger
+# Setting Up the Debugger
 
-### Preparing SketchUp
+*Pre-requisite: [RubyMine Project Setup](RubyMine Project Setup)*
+
+## Preparing SketchUp
 
 In order to debug Ruby code that runs inside of SketchUp we need to configure the debugging communication between SketchUp and the IDE.
 
@@ -28,17 +28,17 @@ Fetch the debugger dll/dylib from our GitHub repository: https://github.com/Sket
 
 Follow the instructions in the README for where to install the debugger library.
 
-### Preparing the IDE
+## Preparing the IDE
 
 Next we can set up RubyMine. To allow RubyMine to launch SketchUp in debug mode we need the assistance of a little launcher script. (This require that you have standalone SketchUp installed on your system.)
 
-#### Launch Script
+### Launch Script
 
 We add a `tools` folder to the TestUp project folder where we can create a  [debug-sketchup.rb](../files/debug-sketchup.rb) file:
 
   ![](images/RubyMine/RubyMine13.png)
 
-#### Debug Configuration
+### Debug Configuration
 
 Now we configure the debug settings for the project; `Run > Edit Configurations...`
 
@@ -56,7 +56,7 @@ To debug Ruby within SketchUp we need to set up remote debugging:
 
   ![](images/RubyMine/RubyMine16.png)
 
-#### Launch Tool
+### Launch Tool
 
 Now we need to set up the debug config to launch SketchUp in debug mode. For that we set up an External Tool that RubyMine will launch when we start the debugging.
 
@@ -74,7 +74,7 @@ Our debug config should look something like this.
 
   ![](images/RubyMine/RubyMine19.png)
 
-#### Debugging
+### Debugging
 
 We can now start debugging. Pick the configuration from the Debug toolbar.
 
