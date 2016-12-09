@@ -1,11 +1,9 @@
-Welcome to the sketchup-ruby-api-tutorials wiki!
+# Guides
 
-# Editors
+The wiki section contain guides that goes beyond just plain code examples.
 
-- [RubyMine](Editors/RubyMine/RubyMine.md)
-  - [Project Setup](Editors/RubyMine/ProjectSetup.md)
-  - [Extension Debugging](Editors/RubyMine/DebuggerSetup.md)
+## Editors
 
-- [RubyMine](RubyMine)
+- [RubyMine](RubyMine Overview)
   - [Project Setup](RubyMine Project Setup)
-  - [Extension Debugging](RubyMineExtensionDebugging)
+  - [Extension Debugging](RubyMine Debugger Setup)
