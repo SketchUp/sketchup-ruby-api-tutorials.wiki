@@ -34,7 +34,7 @@ Next we can set up RubyMine. To allow RubyMine to launch SketchUp in debug mode 
 
 ### Launch Script
 
-We add a `tools` folder to the TestUp project folder where we can create a  [debug-sketchup.rb](../files/debug-sketchup.rb) file:
+We add a `tools` folder to the TestUp project folder where we can create a  [debug-sketchup.rb](files/debug-sketchup.rb) file:
 
   ![](images/RubyMine/RubyMine13.png)
 
@@ -50,7 +50,7 @@ To debug Ruby within SketchUp we need to set up remote debugging:
 
 1. The name will appear in the list of available debug configurations. You can set up multiple configurations if you need to debug in different SketchUp versions.
 2. RubyMine doesn't know if the SketchUp window have closed or not. So we tick the `Single instance only` setting in order to ensure that RubyMine stops listening to previous debug runs if you should need to close and restart SketchUp during your debugging session.
-3. Make sure the port matches the port you specify in your [debug-sketchup.rb](../files/debug-sketchup.rb) that launches SketchUp.
+3. Make sure the port matches the port you specify in your [debug-sketchup.rb](files/debug-sketchup.rb) that launches SketchUp.
 4. `Remote root folder`  is set to the Plugins folder of the SketchUp installation you are debugging.
 5. Ditto for `Local root folder`.
 
@@ -64,7 +64,7 @@ Now we need to set up the debug config to launch SketchUp in debug mode. For tha
 
   ![](images/RubyMine/RubyMine17.png)
 
-Here we configure RubyMine to run [debug-sketchup.rb](../files/debug-sketchup.rb) with a parameter that controls which SketchUp version we want to use.
+Here we configure RubyMine to run [debug-sketchup.rb](files/debug-sketchup.rb) with a parameter that controls which SketchUp version we want to use.
 
 Note we set the `Working directory` to be the project's path so that Ruby finds `debug-sketchup.rb` relative to the project. Otherwise you have to use a full path which makes the project less portable.
 
