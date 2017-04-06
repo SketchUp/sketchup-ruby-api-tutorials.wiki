@@ -18,7 +18,7 @@
 
 # Setting Up the Debugger
 
-*Pre-requisite: [RubyMine Project Setup](RubyMine Project Setup)*
+*Pre-requisite: [RubyMine Project Setup](RubyMine-Project-Setup)*
 
 ## Preparing SketchUp
 
