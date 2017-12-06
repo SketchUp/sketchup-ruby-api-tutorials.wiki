@@ -51,7 +51,7 @@ Code will open a file `tasks.json` where can configure it to launch SketchUp in 
 
   ![](images/VSCode/VSCodeTasksJson.png)
 
-```json
+```
 {
   // See https://go.microsoft.com/fwlink/?LinkId=733558
   // for the documentation about the tasks.json format
@@ -89,7 +89,7 @@ Replace the content with the following:
 
   ![](images/VSCode/VSCodeLaunchJson.png)
 
-```json
+```
 {
   // Use IntelliSense to learn about possible attributes.
   // Hover to view descriptions of existing attributes.
