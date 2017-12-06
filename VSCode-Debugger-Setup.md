@@ -17,15 +17,13 @@
 
 # Setting Up the Debugger
 
-This assumes you have the extension source code in it's own project folder and that you have configured SketchUp to load the extension directly from that location.
-
-TODO: Add page on how to do this.
+This assumes you have the extension source code in it's own project directory and that you have configured SketchUp to [load the extension directly from that location](Development-Setup).
 
 ## Preparing SketchUp
 
 In order to debug Ruby code that runs inside of SketchUp we need to configure the debugging communication between SketchUp and the IDE.
 
-Fetch the debugger dll/dylib from our GitHub repository: https://github.com/SketchUp/sketchup-ruby-debugger
+Fetch the debugger `dll`/`dylib` from our GitHub repository: https://github.com/SketchUp/sketchup-ruby-debugger
 
 Follow the instructions in the [README](https://github.com/SketchUp/sketchup-ruby-debugger/blob/master/README.md) for where to install the debugger library.
 
