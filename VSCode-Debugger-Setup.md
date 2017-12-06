@@ -25,7 +25,7 @@ In order to debug Ruby code that runs inside of SketchUp we need to configure th
 
 Fetch the debugger `dll`/`dylib` from our GitHub repository: https://github.com/SketchUp/sketchup-ruby-debugger
 
-Follow the instructions in the [README](https://github.com/SketchUp/sketchup-ruby-debugger/blob/master/README.md) for where to install the debugger library.
+Follow the instructions in the [README](https://github.com/SketchUp/sketchup-ruby-debugger/blob/master/README.md) for where to install the debugger library. You need at least version 1.1.0.0 to be able to debug from Visual Studio Code.
 
 ## Preparing the IDE
 
