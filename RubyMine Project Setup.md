@@ -37,29 +37,38 @@ Once loaded we find that RubyMine isn't aware of the SketchUp Ruby API.
 
   ![](images/RubyMine/RubyMine4.png)
 
-We can make it aware of the API by adding stubs for it. As part of our migration to use YARD to document our Ruby API we are able to provide stubs generated automatically.
+We can make it ware of the API by adding stubs for it. We provide the stubs via
+a [GitHub repository](https://github.com/SketchUp/ruby-api-stubs) and also as a
+[Ruby Gem](https://rubygems.org/gems/sketchup-api-stubs).
 
-The stubs repository can be found here: https://github.com/SketchUp/ruby-api-stubs
+For RubyMine it's easiest to use the gem.
 
-Clone a copy somewhere on your computer.
+Add a `Gemfile` in the root of your RubyMine project:
 
-  ![](images/RubyMine/RubyMine5.png)
+```ruby
+source 'https://rubygems.org'
 
-## Adding Content Roots
+group :development do
+  gem 'minitest' # Not needed for the stubs, but useful for tests.
+  gem 'sketchup-api-stubs'
+end
+```
 
-Now we need to add the stubs to the project. Go to `File > Settings > Project Structure`
+RubyMine will pick up this Gemfile and offer to install the listed gems if they
+are missing on your system.
 
-  ![](images/RubyMine/RubyMine6.png)
-
-Add the folder for the stubs as a new content root.
-
-  ![](images/RubyMine/RubyMine7.png)
+Once installed RubyMine will use the gem stubs to provide code insight for the
+SketchUp Ruby API.
 
 We can see how RubyMine immediately have a better insight to the SketchUp Ruby API and highlight less warnings.
 
   ![](images/RubyMine/RubyMine8.png)
 
 But still we are getting some warnings for methods that comes from `sketchup.rb` in the `SketchUp/Tools` folders. Let us add that folder as well.
+
+## Adding Content Roots
+
+Go to `File > Settings > Project Structure`
 
   ![](images/RubyMine/RubyMine9.png)
 
