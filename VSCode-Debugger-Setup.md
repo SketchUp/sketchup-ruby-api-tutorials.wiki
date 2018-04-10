@@ -100,10 +100,10 @@ Replace the content with the following:
       "name": "Listen for rdebug-ide",
       "type": "Ruby",
       "request": "attach",
-      "cwd": "${workspaceRoot}/src",
+      "cwd": "${workspaceRoot}",
       "remoteHost": "127.0.0.1",
       "remotePort": "7000",
-      "remoteWorkspaceRoot": "${workspaceRoot}/src"
+      "remoteWorkspaceRoot": "${workspaceRoot}"
     }
   ]
 }
