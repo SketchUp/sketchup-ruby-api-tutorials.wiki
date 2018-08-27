@@ -9,3 +9,4 @@
 
 ## Visual Studio Code
 - [Extension Debugging](VSCode-Debugger-Setup)
+- [SketchUp API Autocomplete](VSCode-Stubs-Setup)
