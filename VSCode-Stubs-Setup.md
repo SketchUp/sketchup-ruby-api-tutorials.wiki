@@ -4,18 +4,7 @@
 
     https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-toc
 -->
-<!-- TOC depthFrom:1 -->
-
-- [Setting Up the API Stubs](#setting-up-the-api-stubs)
-  - [Requirements](#requirements)
-    - [Standalone Ruby](#standalone-ruby)
-    - [Visual Studio Code](#visual-studio-code)
-      - [Ruby](#ruby)
-      - [Ruby Solargraph](#ruby-solargraph)
-    - [Gems](#gems)
-  - [Project Setup](#project-setup)
-
-<!-- /TOC -->
+<!-- TOC depthFrom:1 -->autoauto- [Setting Up the API Stubs](#setting-up-the-api-stubs)auto  - [Requirements](#requirements)auto    - [Standalone Ruby](#standalone-ruby)auto    - [Visual Studio Code](#visual-studio-code)auto      - [Ruby](#ruby)auto      - [Ruby Solargraph](#ruby-solargraph)auto    - [Gems](#gems)auto  - [Project Setup](#project-setup)autoauto<!-- /TOC -->
 
 # Setting Up the API Stubs
 
@@ -93,7 +82,7 @@ require_paths:
 
 # This will load the stubs for the SketchUp API.
 require:
-- sketchup-api-stubs/autoload/sketchup.rb
+- sketchup-api-stubs
 
 # Exclude files that doesn't need to be parsed. Avoids noise and improve performance.
 exclude:
