@@ -19,7 +19,15 @@ else
   program_files_32 = ENV['ProgramFiles(x86)'] || 'C:/Program Files (x86)'
   program_files_64 = ENV['ProgramW6432'] || 'C:/Program Files'
 
-  sketchup_relative = "SketchUp/SketchUp #{version}/SketchUp.exe"
+  sketchup_relative = File.join("SketchUp/SketchUp #{version}")
+
+  if sketchup_version >= 25
+    # SketchUp 2025 and newer use a different folder structure.
+    sketchup_relative = File.join(sketchup_relative, "SketchUp")
+  end
+
+  sketchup_relative = File.join(sketchup_relative, "SketchUp.exe")
+
   sketchup_32 = File.join(program_files_32, sketchup_relative)
   sketchup_64 = File.join(program_files_64, sketchup_relative)
 
